@@ -10,6 +10,6 @@ Pixie Creator adalah proyek video pendek bergaya game pixel retro tentang teknol
 
 ## Panduan produksi
 
-Mulai dari riset dan persetujuan skrip. Setelah itu, siapkan voice-over, BGM, efek suara, dan storyboard untuk disetujui sebelum video dirakit di Higgsfield. [Alur kerja](./AGENTS.md) · [Panduan visual dan audio](./SKILL.md)
+Setelah riset dan persetujuan skrip, buat VO bahasa Inggris secara lokal dengan Qwen3-TTS VoiceDesign (suara A). Simpan WAV mentah di arsip episode. Bandingkan artikulasi dan karakter dengan sampel yang disetujui, lalu atur durasi lewat jeda agar tempo tiap kata tetap utuh. Siapkan BGM, SFX, mix VO + BGM, dan storyboard di komputer lokal. Setelah pengguna menyetujui keempat bahan review, animasikan sprite dan caption secara lokal dengan Python/Pillow. Gabungkan gambar dan audio, render MP4 final dengan FFmpeg lokal, lalu periksa hasilnya sebelum menyimpannya di `outputs/`. [Alur persetujuan](./AGENTS.md) · [Cara produksi, render, dan pemeriksaan kualitas](./SKILL.md)
 
 Ketiga video referensi ada di direktori utama. Bahan kerja tiap episode disimpan secara lokal di `arsip/<nama-episode>/`, dan MP4 final di `outputs/`. Git mengabaikan kedua folder tersebut.
